@@ -1,4 +1,15 @@
-# osobni-stranka
+# Osobní stránka
+
+## O projektu
+
+Vítejte na mé osobní stránce. Najdete zde stručné představení toho, čemu se věnuji, a ukázky mých tří vybraných projektů. Při tvorbě tohoto webu jsem kladla důraz na přehlednost, čistý kód a přístupnost pro všechny uživatele napříč různými zařízeními.
+
+## Nasazená verze
+
+Web je zveřejněný pomocí GitHub Pages:
+
+[Zobrazit osobní stránku](https://phamovathaonhi-sketch.github.io/osobni-stranka/)
+# Media rules
  min-width: Plynule přizpůsobuje rozložení navigace a sloupců od mobilu po široký monitor, aby nevznikal vodorovný posuvník.
  prefers-color-scheme: Přepíná barevné proměnné a posuvníky do tmavého schématu, aby stránka v noci neoslňovala.
  prefers-contrast: Zvyšuje kontrast barev na úroveň WCAG AAA, podtrhává odkazy a odstraňuje pozadí za textem pro maximální čitelnost.
