@@ -1,8 +1,51 @@
+:root {
+  --bg: #ffffff;
+  --surface: #f4f4f6;
+  --text: #121214;
+  --link: #004499;      
+  --border: #595966;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121214;
+    --surface: #1e1e22;
+    --text: #f0f0f2;
+    --link: #7ab8ff;   
+    --border: #8e8e9e;
+  }
+}
+
+@media (prefers-contrast: more) {
+  * {
+    background-image: none !important;
+  }
+
+  a {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+  }
+
+  article, .karta, button, input {
+    border: 2px solid var(--text); 
+  }
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+a {
+  color: var(--link);
+}
+
 *, *::before, *::after { box-sizing: border-box; }
 img { max-width: 100%; height: auto; display: block; }
 nav ul { display: flex; flex-direction: column; gap: 0.5rem; }
+
 @media (min-width: 40em) {
-    nav ul {
+  nav ul {
     flex-direction: row;
     flex-wrap: wrap;
     gap: 1.5rem;
@@ -14,7 +57,7 @@ nav ul { display: flex; flex-direction: column; gap: 0.5rem; }
 }
 
 @media (min-width: 80em) {
-   header,
+  header,
   main,
   footer {
     max-width: 75rem;
@@ -25,37 +68,11 @@ nav ul { display: flex; flex-direction: column; gap: 0.5rem; }
   }
 }
 
-@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
-  :root {
-    --bg: #121214;
-    --surface: #1e1e22;
-    --text: #f0f0f2;
-    --link: #2d4863;
-    --border: #3a3a42;
-  }
-   article, .karta, button, input {
-    border: 2px solid #000000;
-  }
-}
-
-@media (prefers-contrast: more) {
-  * {
-    background-image: none !important; /* Odstraní barevné přechody i obrázky na pozadí */
-  }
-
-  a {
-    text-decoration: underline;
-    text-decoration-thickness: 2px;
-  }
-
- 
-}
-
 @media (prefers-reduced-motion: reduce) {
-  html{
+  html {
     scroll-behavior: auto;
   }
-   *, *::before, *::after {
+  *, *::before, *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
@@ -72,7 +89,7 @@ nav ul { display: flex; flex-direction: column; gap: 0.5rem; }
 }
 
 @media (forced-colors: active) {
- article, .karta, button, input {
+  article, .karta, button, input {
     border: 2px solid ButtonBorder;
     box-shadow: none;
   }
@@ -83,13 +100,26 @@ nav ul { display: flex; flex-direction: column; gap: 0.5rem; }
     outline-offset: 2px;
   }
 }
-:focus-visible{
-   outline: 3px solid #005fcc;
+
+:focus-visible {
+  outline: 3px solid var(--link);
   outline-offset: 3px;
   border-radius: 2px;
 }
-.projekty{
-   padding: 2rem;
-   font-size: 1rem;
-   color: #005fcc;
+
+.projekty {
+  padding: 2rem;
+  font-size: 1rem;
+  color: var(--text); 
+}
+@media (prefers-contrast: more) and (prefers-color-scheme: dark) {
+  :root {
+    --barva-text: #ffffff;
+    --barva-pozadi: #000000;
+    --barva-karta: #000000;
+    --barva-hlavicka: #000000;
+    --barva-ramecek: #ffffff;
+    --barva-odkaz: #b3d1ff;    
+    --barva-focus: #ffffff;
+  }
 }
